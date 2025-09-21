@@ -1,0 +1,5 @@
+{
+  "name": "GitHub Profile Ranker AI",
+  "description": "An AI-powered tool that takes multiple GitHub profile usernames, fetches their stats (like non-forked repositories and followers), and uses Gemini to rank them and provide a detailed review for each.",
+  "requestFramePermissions": []
+}
